@@ -10,16 +10,16 @@
     "failed": 0
   },
   "totals": {
-    "browserRules": 822551,
-    "dnsDomains": 340295,
-    "addedRules": 506,
-    "removedRules": 265,
-    "addedDomains": 422,
-    "removedDomains": 44,
+    "browserRules": 822896,
+    "dnsDomains": 340665,
+    "addedRules": 3362,
+    "removedRules": 3017,
+    "addedDomains": 3322,
+    "removedDomains": 2952,
     "ruleTypes": {
-      "network": 751348,
-      "cosmetic": 62319,
-      "exception": 8351,
+      "network": 751683,
+      "cosmetic": 62328,
+      "exception": 8352,
       "other": 533
     }
   },
