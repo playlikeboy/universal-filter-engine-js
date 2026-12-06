@@ -13,9 +13,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 80690,
-      "parsedDomains": 46759,
-      "linesSeen": 80971,
+      "parsedRules": 81020,
+      "parsedDomains": 47090,
+      "linesSeen": 81301,
       "rejectedLines": 1
     },
     {
@@ -30,9 +30,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 56965,
-      "parsedDomains": 43574,
-      "linesSeen": 57751,
+      "parsedRules": 56972,
+      "parsedDomains": 43578,
+      "linesSeen": 57758,
       "rejectedLines": 1
     },
     {
@@ -47,9 +47,9 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 5883,
+      "parsedRules": 5885,
       "parsedDomains": 36,
-      "linesSeen": 10496,
+      "linesSeen": 10498,
       "rejectedLines": 1
     },
     {
@@ -64,9 +64,9 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 1805,
+      "parsedRules": 1804,
       "parsedDomains": 89,
-      "linesSeen": 3447,
+      "linesSeen": 3446,
       "rejectedLines": 0
     },
     {
@@ -81,9 +81,9 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 4882,
+      "parsedRules": 4883,
       "parsedDomains": 58,
-      "linesSeen": 7076,
+      "linesSeen": 7077,
       "rejectedLines": 0
     },
     {
@@ -98,9 +98,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 136887,
-      "parsedDomains": 60348,
-      "linesSeen": 153841,
+      "parsedRules": 137228,
+      "parsedDomains": 60687,
+      "linesSeen": 154182,
       "rejectedLines": 42
     },
     {
@@ -115,9 +115,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 502111,
-      "parsedDomains": 123508,
-      "linesSeen": 505958,
+      "parsedRules": 502117,
+      "parsedDomains": 123512,
+      "linesSeen": 505964,
       "rejectedLines": 1
     },
     {
