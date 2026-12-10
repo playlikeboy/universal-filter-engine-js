@@ -13,9 +13,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 82168,
-      "parsedDomains": 48217,
-      "linesSeen": 82449,
+      "parsedRules": 82570,
+      "parsedDomains": 48607,
+      "linesSeen": 82851,
       "rejectedLines": 1
     },
     {
@@ -30,9 +30,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 57004,
-      "parsedDomains": 43607,
-      "linesSeen": 57790,
+      "parsedRules": 57020,
+      "parsedDomains": 43620,
+      "linesSeen": 57806,
       "rejectedLines": 1
     },
     {
@@ -64,9 +64,9 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 1805,
+      "parsedRules": 1807,
       "parsedDomains": 89,
-      "linesSeen": 3450,
+      "linesSeen": 3452,
       "rejectedLines": 0
     },
     {
@@ -81,9 +81,9 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 4883,
-      "parsedDomains": 59,
-      "linesSeen": 7075,
+      "parsedRules": 4741,
+      "parsedDomains": 55,
+      "linesSeen": 6882,
       "rejectedLines": 0
     },
     {
@@ -98,9 +98,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 138516,
-      "parsedDomains": 61913,
-      "linesSeen": 155478,
+      "parsedRules": 138938,
+      "parsedDomains": 62311,
+      "linesSeen": 155913,
       "rejectedLines": 42
     },
     {
@@ -115,9 +115,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 531933,
-      "parsedDomains": 124559,
-      "linesSeen": 535781,
+      "parsedRules": 531953,
+      "parsedDomains": 124569,
+      "linesSeen": 535802,
       "rejectedLines": 1
     },
     {
