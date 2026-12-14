@@ -13,9 +13,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 83583,
-      "parsedDomains": 49613,
-      "linesSeen": 83864,
+      "parsedRules": 81349,
+      "parsedDomains": 47397,
+      "linesSeen": 81630,
       "rejectedLines": 1
     },
     {
@@ -30,9 +30,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 57049,
-      "parsedDomains": 43642,
-      "linesSeen": 57836,
+      "parsedRules": 57055,
+      "parsedDomains": 43651,
+      "linesSeen": 57842,
       "rejectedLines": 1
     },
     {
@@ -47,9 +47,9 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 5884,
+      "parsedRules": 5883,
       "parsedDomains": 36,
-      "linesSeen": 10497,
+      "linesSeen": 10496,
       "rejectedLines": 1
     },
     {
@@ -64,7 +64,7 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 1806,
+      "parsedRules": 1805,
       "parsedDomains": 90,
       "linesSeen": 3447,
       "rejectedLines": 0
@@ -81,9 +81,9 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 4741,
+      "parsedRules": 4742,
       "parsedDomains": 55,
-      "linesSeen": 6882,
+      "linesSeen": 6886,
       "rejectedLines": 0
     },
     {
@@ -98,9 +98,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 139952,
-      "parsedDomains": 63295,
-      "linesSeen": 156946,
+      "parsedRules": 137836,
+      "parsedDomains": 61182,
+      "linesSeen": 154842,
       "rejectedLines": 42
     },
     {
@@ -115,9 +115,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 531986,
-      "parsedDomains": 124591,
-      "linesSeen": 535837,
+      "parsedRules": 535665,
+      "parsedDomains": 128233,
+      "linesSeen": 539516,
       "rejectedLines": 1
     },
     {
@@ -150,8 +150,8 @@
       "status": "ok",
       "error": null,
       "parsedRules": 0,
-      "parsedDomains": 87680,
-      "linesSeen": 94510,
+      "parsedDomains": 90755,
+      "linesSeen": 97589,
       "rejectedLines": 21
     }
   ]
