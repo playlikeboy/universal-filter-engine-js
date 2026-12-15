@@ -13,9 +13,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 81349,
-      "parsedDomains": 47397,
-      "linesSeen": 81630,
+      "parsedRules": 81758,
+      "parsedDomains": 47799,
+      "linesSeen": 82039,
       "rejectedLines": 1
     },
     {
@@ -30,9 +30,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 57055,
-      "parsedDomains": 43651,
-      "linesSeen": 57842,
+      "parsedRules": 57065,
+      "parsedDomains": 43657,
+      "linesSeen": 57852,
       "rejectedLines": 1
     },
     {
@@ -98,9 +98,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 137836,
-      "parsedDomains": 61182,
-      "linesSeen": 154842,
+      "parsedRules": 138267,
+      "parsedDomains": 61585,
+      "linesSeen": 155275,
       "rejectedLines": 42
     },
     {
@@ -115,9 +115,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 535665,
-      "parsedDomains": 128233,
-      "linesSeen": 539516,
+      "parsedRules": 547316,
+      "parsedDomains": 128592,
+      "linesSeen": 551165,
       "rejectedLines": 1
     },
     {
