@@ -10,15 +10,15 @@
     "failed": 0
   },
   "totals": {
-    "browserRules": 883703,
-    "dnsDomains": 361173,
-    "addedRules": 369,
-    "removedRules": 35,
-    "addedDomains": 338,
+    "browserRules": 884095,
+    "dnsDomains": 361543,
+    "addedRules": 411,
+    "removedRules": 19,
+    "addedDomains": 370,
     "removedDomains": 0,
     "ruleTypes": {
-      "network": 812280,
-      "cosmetic": 62522,
+      "network": 812662,
+      "cosmetic": 62532,
       "exception": 8366,
       "other": 535
     }
