@@ -13,9 +13,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 87091,
-      "parsedDomains": 53012,
-      "linesSeen": 87373,
+      "parsedRules": 87477,
+      "parsedDomains": 53395,
+      "linesSeen": 87759,
       "rejectedLines": 1
     },
     {
@@ -30,9 +30,9 @@
       "licenseUrl": "https://easylist.to/pages/policy.html",
       "status": "ok",
       "error": null,
-      "parsedRules": 57300,
-      "parsedDomains": 43820,
-      "linesSeen": 58090,
+      "parsedRules": 57310,
+      "parsedDomains": 43830,
+      "linesSeen": 58100,
       "rejectedLines": 1
     },
     {
@@ -81,9 +81,9 @@
       "licenseUrl": "https://github.com/uBlockOrigin/uAssets/blob/master/LICENSE",
       "status": "ok",
       "error": null,
-      "parsedRules": 4805,
+      "parsedRules": 4806,
       "parsedDomains": 55,
-      "linesSeen": 6977,
+      "linesSeen": 6979,
       "rejectedLines": 0
     },
     {
@@ -98,9 +98,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 144399,
-      "parsedDomains": 67424,
-      "linesSeen": 161475,
+      "parsedRules": 144789,
+      "parsedDomains": 67796,
+      "linesSeen": 161872,
       "rejectedLines": 42
     },
     {
@@ -115,9 +115,9 @@
       "licenseUrl": "https://github.com/AdguardTeam/AdGuardFilters",
       "status": "ok",
       "error": null,
-      "parsedRules": 183770,
-      "parsedDomains": 129807,
-      "linesSeen": 187632,
+      "parsedRules": 183791,
+      "parsedDomains": 129824,
+      "linesSeen": 187653,
       "rejectedLines": 1
     },
     {
@@ -150,8 +150,8 @@
       "status": "ok",
       "error": null,
       "parsedRules": 0,
-      "parsedDomains": 85524,
-      "linesSeen": 92362,
+      "parsedDomains": 85361,
+      "linesSeen": 92198,
       "rejectedLines": 21
     }
   ]
